@@ -1,4 +1,5 @@
 changelog = {
+	[[Platform cutover test: update the name of room 3431.]],
 	[[Initial release.]],
 	[[Added Temple of War]],
 	[[Added in special exits for Hashan's warp hubs]],
